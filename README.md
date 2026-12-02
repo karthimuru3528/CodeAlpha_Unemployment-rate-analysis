@@ -72,15 +72,12 @@ The project uses two unemployment datasets:
 
 Dataset Sources
 
-The datasets used in this project are publicly available for educational and analytical purposes.
+The datasets are publicly available for educational and analytical purposes.
 
-1. Unemployment in India.csv
-   "Download Dataset" (https://github.com/hithaswigs-dev/CodeAlpha_Unemployment_Analysis)
+1. Unemployment in India.csv – [Add original dataset download link here]
+2. Unemployment_Rate_upto_11_2020.csv – [Add original dataset download link here]
 
-2. Unemployment_Rate_upto_11_2020.csv
-   "Download Dataset" (https://github.com/hithaswigs-dev/CodeAlpha_Unemployment_Analysis)
-
-Source: GitHub – CodeAlpha Unemployment Analysis Dataset Repository.
+Note: Replace the placeholders with the original download pages from which you obtained the CSV files.
 
 ⚙️ Installation and Setup
 
@@ -92,11 +89,11 @@ Prerequisites
 
 Step 1: Clone the Repository
 
-git clone 
+git clone https://github.com/karthimuru3528/CodeAlpha_Unemployment-rate-analysis.git
 
 Step 2: Navigate to the Project Folder
 
-cd unemployment_project
+cd CodeAlpha_Unemployment-rate-analysis
 
 Step 3: Install Required Libraries
 
@@ -128,8 +125,6 @@ The project follows these major stages:
 
 📈 Visualisations Generated
 
-The project generates seven visualisations:
-
 Chart| Description
 01 – National Trend| Monthly unemployment trends in India
 02 – Rural vs Urban| Comparison of rural and urban unemployment
@@ -139,37 +134,37 @@ Chart| Description
 06 – Seasonality| Analysis of monthly unemployment variations
 07 – Unemployment vs Participation| Relationship between unemployment and labour force participation
 
-📊 Project Visualizations
+## 📊 Project Visualizations
 
 The following visualizations highlight unemployment trends in India, the impact of COVID-19, regional differences, and labour participation patterns.
 
-1. National Unemployment Trend
+### 1. National Unemployment Trend
 
-"National Unemployment Trend" (output/charts/01_national_trend.png)
+![National Unemployment Trend](output/charts/01_national_trend.png)
 
-2. Rural vs Urban Unemployment
+### 2. Rural vs Urban Unemployment
 
-"Rural vs Urban Unemployment" (output/charts/02_rural_vs_urban.png)
+![Rural vs Urban Unemployment](output/charts/02_rural_vs_urban.png)
 
-3. State Baseline vs Peak Unemployment
+### 3. State Baseline vs Peak Unemployment
 
-"State Baseline vs Peak" (output/charts/03_state_baseline_vs_peak.png)
+![State Baseline vs Peak](output/charts/03_state_baseline_vs_peak.png)
 
-4. State-wise Unemployment Heatmap – 2020
+### 4. State-wise Unemployment Heatmap – 2020
 
-"State Unemployment Heatmap" (output/charts/04_state_heatmap_2020.png)
+![State Unemployment Heatmap](output/charts/04_state_heatmap_2020.png)
 
-5. Regional Unemployment Comparison
+### 5. Regional Unemployment Comparison
 
-"Regional Zones" (output/charts/05_regional_zones.png)
+![Regional Zones](output/charts/05_regional_zones.png)
 
-6. Unemployment Seasonality
+### 6. Unemployment Seasonality
 
-"Unemployment Seasonality" (output/charts/06_seasonality.png)
+![Unemployment Seasonality](output/charts/06_seasonality.png)
 
-7. Unemployment vs Labour Participation
+### 7. Unemployment vs Labour Participation
 
-"Unemployment vs Participation" (output/charts/07_unemployment_vs_participation.png)
+![Unemployment vs Participation](output/charts/07_unemployment_vs_participation.png)
 
 📋 Key Findings
 
